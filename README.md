@@ -1,2 +1,15 @@
-# new-life
-there has nothing
+
+# New Life
+
+这是我的第一个 GitHub 项目。
+
+## 项目目标
+
+- 学习 GitHub 的基本操作
+- 探索 AI 协作开发
+- 记录项目开发过程
+
+## 当前进度
+
+项目初始化阶段。
+
